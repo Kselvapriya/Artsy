@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/Artsy/static/css/main.9624ca31.css",
+    "main.js": "/Artsy/static/js/main.3d444c55.js",
+    "static/js/453.68d2f560.chunk.js": "/Artsy/static/js/453.68d2f560.chunk.js",
+    "static/media/slide22.jpeg": "/Artsy/static/media/slide22.b8642218ed4f73a1729b.jpeg",
+    "static/media/slide1.jpeg": "/Artsy/static/media/slide1.a37f51153e53888fc91c.jpeg",
+    "static/media/slide33.jpeg": "/Artsy/static/media/slide33.f3c2d1157a42d1215849.jpeg",
+    "static/media/Os1.jpeg": "/Artsy/static/media/Os1.f1de4ea2e816ef211fd6.jpeg",
+    "static/media/Aw9.jpeg": "/Artsy/static/media/Aw9.72b8cbad321ddad8b6ae.jpeg",
+    "static/media/Aw6.jpeg": "/Artsy/static/media/Aw6.f221959f854f591ccf6d.jpeg",
+    "static/media/Aw1.jpeg": "/Artsy/static/media/Aw1.a5db5f9c4c98f9a6e616.jpeg",
+    "static/media/Aw2.jpeg": "/Artsy/static/media/Aw2.a7f51ae91470a6771852.jpeg",
+    "static/media/Aw7.jpeg": "/Artsy/static/media/Aw7.68cbccd556170240833f.jpeg",
+    "static/media/Hd6.jpeg": "/Artsy/static/media/Hd6.1298ab9b9ee3333d8eec.jpeg",
+    "static/media/Aw4.jpeg": "/Artsy/static/media/Aw4.58566f80fb2896d08d9c.jpeg",
+    "static/media/Aw3.jpeg": "/Artsy/static/media/Aw3.8ac3f03c0870f38f1876.jpeg",
+    "static/media/A1.jpeg": "/Artsy/static/media/A1.cd3bb962515f0d1813ab.jpeg",
+    "static/media/slick.svg": "/Artsy/static/media/slick.2630a3e3eab21c607e21.svg",
+    "static/media/slick.eot": "/Artsy/static/media/slick.a4e97f5a2a64f0ab1323.eot",
+    "static/media/slick.ttf": "/Artsy/static/media/slick.c94f7671dcc99dce43e2.ttf",
+    "static/media/slick.woff": "/Artsy/static/media/slick.295183786cd8a1389865.woff",
+    "index.html": "/Artsy/index.html",
+    "main.9624ca31.css.map": "/Artsy/static/css/main.9624ca31.css.map",
+    "main.3d444c55.js.map": "/Artsy/static/js/main.3d444c55.js.map",
+    "453.68d2f560.chunk.js.map": "/Artsy/static/js/453.68d2f560.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9624ca31.css",
+    "static/js/main.3d444c55.js"
+  ]
+}
